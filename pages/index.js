@@ -1,9 +1,14 @@
 import PopupWithForm from "../components/PopupWithForm.js";
-import { v4 as uuidv4 } from "https://jspm.dev/uuid";
 import { initialTodos, validationConfig } from "../utils/constants.js";
 import Todo from "../components/Todo.js";
 import FormValidator from "../components/FormValidator.js";
 import Section from "../components/Section.js";
+
+// Generate unique IDs locally instead of importing uuid from jspm.dev.
+// That CDN import is a static module import, so if it fails to load, this
+// whole file fails and nothing renders — the empty list, the "X out of Y"
+// counter, and the dead "+ Add Todo" button seen on the live demo.
+const uuidv4 = () => crypto.randomUUID();
 
 // ===== DOM ELEMENTS =====
 const addTodoButton = document.querySelector(".button_action_add");

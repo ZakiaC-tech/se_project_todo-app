@@ -23,7 +23,7 @@ This project was built using:
 - **CSS (BEM methodology)** for styling and layout
 - **JavaScript (ES6)** with classes and modules
 - **Object-Oriented Programming (OOP)** principles
-- **UUID (via CDN)** for generating unique IDs for to-do items
+- **UUIDs via the browser's built-in `crypto.randomUUID()`** for generating unique IDs for to-do items
 - **Git & GitHub** for version control
 - **GitHub Pages** for deployment
 
