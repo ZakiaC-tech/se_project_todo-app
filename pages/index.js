@@ -2,7 +2,7 @@ import PopupWithForm from "../components/PopupWithForm.js";
 import { initialTodos, validationConfig } from "../utils/constants.js";
 import Todo from "../components/Todo.js";
 import FormValidator from "../components/FormValidator.js";
-import Section from "../components/Section.js";
+import Section from "../components/section.js"; // file name is lowercase; GitHub Pages is case-sensitive
 
 // Generate unique IDs locally instead of importing uuid from jspm.dev.
 // That CDN import is a static module import, so if it fails to load, this
